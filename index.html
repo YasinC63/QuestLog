@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="app.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+    <title>QuestLog</title>
+</head>
+<body>
+
+  <header>
+    <h1>QuestLog</h1>
+    <p>Mes objectifs de l'année <span id="annee-titre"></span></p>
+  </header>
+
+  <main>
+
+    <section id="stats">
+      <p>Total : <span id="stat-total">0</span></p>
+      <p>Complétées : <span id="stat-done">0</span></p>
+      <p>Progression : <span id="stat-pct">0%</span></p>
+    </section>
+
+    <section id="quetes-principales">
+      <h2>⚔️ Quêtes principales</h2>
+      <ul id="list-principales"></ul>
+      <button id="btn-ajouter-principale">+ Ajouter</button>
+      <div id="input-principale" hidden>
+        <input type="text" id="text-principale" placeholder="Nouvelle quête...">
+        <button id="valider-principale">Valider</button>
+        <button id="annuler-principale">Annuler</button>
+      </div>
+    </section>
+
+    <section id="quetes-secondaires">
+      <h2>🛡️ Quêtes secondaires</h2>
+      <ul id="list-secondaires"></ul>
+      <button id="btn-ajouter-secondaire">+ Ajouter</button>
+      <div id="input-secondaire" hidden>
+        <input type="text" id="text-secondaire" placeholder="Nouvelle quête...">
+        <button id="valider-secondaire">Valider</button>
+        <button id="annuler-secondaire">Annuler</button>
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>
